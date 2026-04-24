@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <!-- Main Product Page -->
+    <url>
+        <loc>https://wallhacksp-004.shop/</loc>
+        <lastmod>2026-04-24</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://wallhacksp-004.shop/"/>
+        <image:image>
+            <image:loc>https://m.media-amazon.com/images/I/71E5-gvAdjL._AC_SL1500_.jpg</image:loc>
+            <image:title>WALLHACK SP-004 Glass Gaming Mousepad - Premium Speed Pad for Esports</image:title>
+        </image:image>
+    </url>
+    <!-- Legal Pages -->
+    <url>
+        <loc>https://wallhacksp-004.shop/privacy-policy/</loc>
+        <lastmod>2026-04-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://wallhacksp-004.shop/terms-of-service/</loc>
+        <lastmod>2026-04-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://wallhacksp-004.shop/cookie-policy/</loc>
+        <lastmod>2026-04-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://wallhacksp-004.shop/affiliate-disclosure/</loc>
+        <lastmod>2026-04-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <!-- Shipping and Returns -->
+    <url>
+        <loc>https://wallhacksp-004.shop/shipping/</loc>
+        <lastmod>2026-04-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
+    </url>
+    <url>
+        <loc>https://wallhacksp-004.shop/returns/</loc>
+        <lastmod>2026-04-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
+    </url>
+</urlset>
